@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "name": "Linux on ARM64",
+            "cStandard": "c99",
+            "intelliSenseMode": "linux-clang-arm64",
+            "compileCommands": "${workspaceFolder}/compile_commands.json",
+            "includePath": [
+                "${workspaceFolder}/../org-kernel-linux-object/include"
+            ]
+        }
+    ],
+    "version": 4
+}

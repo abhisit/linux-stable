@@ -1,0 +1,41 @@
+{
+    //
+    // VS Code Editor
+    //
+    "editor.formatOnSave": true,
+    "files.associations": {
+        "*.ld": "linkerscript",
+    },
+    //
+    // General editor settings
+    //
+    "editor.tabSize": 8, // Linux kernel uses tabs
+    "editor.insertSpaces": false, // Linux kernel has no spaces
+    "git.ignoreLimitWarning": true,
+    // Language-specific settings for C/C++
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+        "editor.formatOnSave": true
+    },
+    //
+    // Code Analyzer/clangd
+    //
+    "clangd.enable": true,
+    "clangd.path": "clangd",
+    "clangd.arguments": [
+        "-j=12",
+        "-query-driver=clang++",
+        "--compile-commands-dir=${workspaceFolder}/../org-kernel-linux-object/"
+    ],
+    //
+    // Don't use Copilot
+    //
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "github.copilot.enable": {
+        "*": false,
+    },
+}

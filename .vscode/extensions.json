@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    // C++, CMake and Kconfig
+    "ms-vscode.cmake-tools",
+    "llvm-vs-code-extensions.vscode-clangd",
+    "EditorConfig.EditorConfig",
+    "espressif.esp-idf-extension",
+    "cheshirekow.cmake-format",
+    // Git
+    "eamodio.gitlens",
+    // GNU Linker
+    "ZixuanWang.linkerscript",
+    // Cortex-A72 debug
+    "marus25.cortex-debug",
+  ],
+  "unwantedRecommendations": [
+    // Both are conflict with clangd
+    "ms-vscode.cpptools-extension-pack",
+    "ms-vscode.cpptools-themes", // Selected by ms-vscode.cpptools-extension-pack
+    // Not confilct, but don't need
+    "ms-vscode.cpptools",
+    "ms-vscode.cpp-devtools"
+  ]
+}
